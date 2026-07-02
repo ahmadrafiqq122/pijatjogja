@@ -2,7 +2,7 @@
 <?= $this->section('content') ?>
 
 <!-- HERO BANNER - Full Screen -->
-<section class="hero-section" style="background-image: linear-gradient(135deg, rgba(20, 30, 48, 0.4), rgba(30, 40, 60, 0.4)), url('/images/hero-bg.webp'); background-position: center; background-size: cover; background-repeat: no-repeat; background-attachment: fixed; position: relative; top: 0; left: 0; width: 100%; height: 100vh; margin: 0 !important; padding: 0 !important; display: flex; align-items: center; justify-content: flex-start; overflow: hidden; z-index: 5; box-sizing: border-box;">
+<section class="hero-section" style="background-image: linear-gradient(135deg, rgba(20, 30, 48, 0.4), rgba(30, 40, 60, 0.4)), url('/images/hero-bg.webp'); background-position: center; background-size: cover; background-repeat: no-repeat; background-attachment: fixed; position: relative; top: 0; left: 0; width: 100%; min-height: 100vh; margin: 0 !important; padding: 0 !important; display: flex; align-items: center; justify-content: flex-start; overflow: visible; z-index: 5; box-sizing: border-box;">
     <div style="z-index: 10; width: 100%; padding: 0 20px; max-width: 1200px; margin: 0 auto; position: relative;">
         <div style="max-width: 600px;">
             <!-- Main Title -->
@@ -41,7 +41,7 @@
 
             <!-- Action Buttons -->
             <div style="display: flex; flex-direction: column; gap: 12px; max-width: 300px;">
-                <a href="<?= base_url('pricing') ?>" style="display: block; background: #E67E22; color: white; font-weight: 700; padding: 16px 32px; border-radius: 6px; text-decoration: none; text-align: center; transition: all 0.25s; box-shadow: 0 8px 20px rgba(230, 126, 34, 0.3);">
+                <a href="/pricing" style="display: block; background: #E67E22; color: white; font-weight: 700; padding: 16px 32px; border-radius: 6px; text-decoration: none; text-align: center; transition: all 0.25s; box-shadow: 0 8px 20px rgba(230, 126, 34, 0.3);">
                     Lihat Harga Paket
                 </a>
                 <a href="<?= \App\Helpers\WhatsAppHelper::link() ?>" style="display: block; background: linear-gradient(135deg, #25D366 0%, #06B6D4 100%); border: none; color: #ffffff; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none; text-align: center; transition: transform 0.2s ease, box-shadow 0.2s ease; box-shadow: 0 8px 24px rgba(6,182,212,0.18);" target="_blank" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 12px 36px rgba(6,182,212,0.22)'" onmouseout="this.style.transform='none'; this.style.boxShadow='0 8px 24px rgba(6,182,212,0.18)'">
@@ -56,7 +56,7 @@
 </section>
 
 <!-- TENTANG KAMI SECTION -->
-<section id="tentang-kami" class="animate-on-scroll" style="background: white; padding: 5rem 2rem;">
+<section id="tentang-kami" style="background: white; padding: 5rem 2rem;">
     <div class="container-lg">
         <div style="max-width: 800px; margin: 0 auto; text-align: center;">
             <!-- Konten -->
@@ -80,7 +80,7 @@
 
 
 <!-- SERVICES GRID -->
-<section id="services" class="animate-on-scroll" style="background: #F8FAFC; padding: 5rem 0;">
+<section id="services" style="background: #F8FAFC; padding: 5rem 0;">
     <div class="container-lg">
         <h2 style="text-align: center; font-size: 2.5rem; font-weight: 800; color: #0F172A; margin-bottom: 1rem;">
             Layanan Kami
@@ -93,10 +93,10 @@
             <?php foreach ($featured_services as $idx => $service): ?>
             <div class="col-md-6 col-lg-4">
                 <div style="background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: all 0.3s; cursor: pointer;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 12px 32px rgba(6,182,212,0.2)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'">
-                    <a href="<?= base_url('layanan/' . $service['slug']) ?>" style="text-decoration: none; color: inherit; display: block;">
+                    <a href="/layanan/<?= $service['slug'] ?>" style="text-decoration: none; color: inherit; display: block;">
                         <div style="height: 200px; overflow: hidden; background: #E2E8F0;">
                             <?php if (!empty($service['image'])): ?>
-                                <img src="<?= base_url('uploads/' . $service['image']) ?>" alt="<?= $service['name'] ?>" fetchpriority="high" style="width: 100%; height: 100%; object-fit: cover;">
+                                <img src="/uploads/<?= $service['image'] ?>" alt="<?= $service['name'] ?>" fetchpriority="high" style="width: 100%; height: 100%; object-fit: cover;">
                             <?php else: ?>
                                 <img src="/pijat.jpg" alt="<?= $service['name'] ?>" fetchpriority="high" style="width: 100%; height: 100%; object-fit: cover;">
                             <?php endif; ?>
@@ -121,7 +121,7 @@
 </section>
 
 <!-- TESTIMONIAL SECTION -->
-<section id="testimonial" class="animate-on-scroll" style="background: white; padding: 4rem 0;">
+<section id="testimonial" style="background: white; padding: 4rem 0;">
     <div class="container-lg">
         <h2 style="text-align: center; font-size: 2rem; font-weight: 800; color: #0F172A; margin-bottom: 3rem;">
             Testimonial
@@ -166,7 +166,7 @@
 </section>
 
 <!-- JAM KERJA SECTION -->
-<section id="jam-kerja" class="animate-on-scroll" style="background: linear-gradient(135deg, rgba(43, 24, 16, 0.85) 0%, rgba(15, 23, 42, 0.85) 100%), url('/pijat.webp') center/cover no-repeat; padding: 3rem 2rem; position: relative; min-height: 200px; display: flex; align-items: center; justify-content: center;">
+<section id="jam-kerja" style="background: linear-gradient(135deg, rgba(43, 24, 16, 0.85) 0%, rgba(15, 23, 42, 0.85) 100%), url('/pijat.webp') center/cover no-repeat; padding: 3rem 2rem; position: relative; min-height: 200px; display: flex; align-items: center; justify-content: center;">
     <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.4) 100%); z-index: 1;"></div>
     
     <div style="text-align: center; color: white; position: relative; z-index: 2; max-width: 600px;">
@@ -186,7 +186,7 @@
 
 
 <!-- FEATURES - Why Choose Us -->
-<section id="features" class="animate-on-scroll" style="background: white; padding: 5rem 0;">
+<section id="features" style="background: white; padding: 5rem 0;">
     <div class="container-lg">
         <h2 style="text-align: center; font-size: 2.5rem; font-weight: 800; color: #0F172A; margin-bottom: 0.5rem;">
             Kenapa Harus Memilih

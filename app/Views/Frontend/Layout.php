@@ -5,15 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="<?= $meta_description ?? 'Kind Massage - Premium Layanan Pijat Panggilan di Yogyakarta. Terapis Profesional, Bersertifikat, Harga Terjangkau.' ?>">
     <meta name="keywords" content="<?= $meta_keywords ?? 'pijat panggilan jogja, massage yogyakarta, pijat hotel, spa panggilan, kind massage' ?>">
-    <meta property="og:title" content="<?= $meta_title ?? 'Kind Massage - Premium Pijat Panggilan Yogyakarta' ?>">
-    <meta property="og:image" content="<?= base_url('images/og-image.jpg') ?>">
+    <meta property="og:title" content="<?= $meta_title ?? 'Heritage Massage — Relaksasi Nyaman, Pelayanan Berkesan' ?>">
+    <meta property="og:image" content="/images/og-image.jpg">
     <meta property="og:description" content="Layanan pijat profesional dan relaksasi premium di rumah, hotel, atau kantor Anda.">
     <meta name="twitter:card" content="summary_large_image">
-    <title><?= $meta_title ?? 'Kind Massage - Pijat Panggilan Profesional Yogyakarta' ?></title>
+    <title><?= $meta_title ?? 'Heritage Massage — Relaksasi Nyaman, Pelayanan Berkesan' ?></title>
+    <!-- Favicon: use SVG data URI that matches header icon -->
+    <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgMTAwJz48cmVjdCB3aWR0aD0nMTAwJyBoZWlnaHQ9JzEwMCcgZmlsbD0nJTIzM0QyODE3Jy8+PHBhdGggZD0nTTIwIDUwIEMzNSAxMCw2NSAxMCw4MCA1MCBDNjUgOTAsMzUgOTAsMjAgNTAgWicgZmlsbD0nJTIzRDRBRjM3Jy8+PC9zdmc+" type="image/svg+xml">
+    <link rel="shortcut icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgMTAwJz48cmVjdCB3aWR0aD0nMTAwJyBoZWlnaHQ9JzEwMCcgZmlsbD0nJTIzM0QyODE3Jy8+PHBhdGggZD0nTTIwIDUwIEMzNSAxMCw2NSAxMCw4MCA1MCBDNjUgOTAsMzUgOTAsMjAgNTAgWicgZmlsbD0nJTIzRDRBRjM3Jy8+PC9zdmc+">
+    <meta name="theme-color" content="#D4AF37">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preload" as="image" href="<?= base_url('images/hero-bg.webp') ?>">
-    <link rel="stylesheet" href="<?= base_url('assets/css/style.css') ?>">
+    <link rel="preload" as="image" href="/images/hero-bg.webp">
+    <link rel="stylesheet" href="/assets/css/style.css">
     <style>
         /* Universal Reset - CRITICAL */
         * {
@@ -270,29 +274,59 @@
         }
         
         .footer-premium {
-            background: #0F172A;
-            border-top: 1px solid #1E293B;
+            background: linear-gradient(135deg, #3D2817 0%, #5C3D2E 50%, #4A3728 100%);
+            border-top: 3px solid #D4AF37;
             padding: 3rem 0 150px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .footer-premium::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            /* subtle gold radial highlights */
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(212, 175, 55, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(212, 175, 55, 0.03) 0%, transparent 50%),
+                /* repeating leaf ornament (SVG data URI) */
+                url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20200%20200%22%3E%3Cg%20fill=%22none%22%20stroke=%22%23D4AF37%22%20stroke-opacity=%220.06%22%20stroke-width=%222%22%3E%3Cpath%20d=%22M20%20100%20C60%2020,140%2020,180%20100%20C140%20180,60%20180,20%20100%20Z%22/%3E%3C/g%3E%3C/svg%3E");
+            background-repeat: repeat, repeat, repeat;
+            background-position: center, center, 0 0;
+            background-size: auto, auto, 220px 220px;
+            pointer-events: none;
+            mix-blend-mode: overlay;
+            opacity: 0.12;
+        }
+        
+        .footer-premium > .container-lg {
+            position: relative;
+            z-index: 1;
         }
         
         .footer-premium h5 {
-            color: #06B6D4;
+            color: #D4AF37;
             font-weight: 700;
             margin-bottom: 1.5rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
         }
         
         .footer-premium a {
-            color: #CBD5E1;
+            color: #E8C95F;
             transition: all 0.3s;
+            text-decoration: none;
         }
         
         .footer-premium a:hover {
-            color: #06B6D4;
-            padding-left: 5px;
+            color: #FFD700;
+            text-shadow: 0 0 8px rgba(212, 175, 55, 0.5);
         }
         
         .footer-premium p {
-            color: #94A3B8;
+            color: #E8D5C4;
             line-height: 1.8;
         }
         
@@ -500,17 +534,19 @@
     <!-- Navbar Premium -->
     <nav class="navbar navbar-expand-lg" style="position: fixed; top: 0; left: 0; right: 0; z-index: 1000; width: 100%; padding: 12px 20px;">
         <div class="container-lg" style="padding: 0; display: flex; justify-content: space-between; align-items: center;">
-            <a class="navbar-brand" href="<?= base_url('/') ?>">
+            <a class="navbar-brand" href="/" id="brandLink">
                 <i class="fas fa-spa"></i>
                 <span><?= env('BRAND_NAME', 'Heritage Massage') ?></span>
             </a>
             
             <!-- Desktop Menu -->
             <ul class="navbar-nav" style="flex-direction: row; margin: 0;">
-                <li class="nav-item"><a class="nav-link" href="<?= base_url('/') ?>"><i class="fas fa-home me-1"></i>Beranda</a></li>
-                <li class="nav-item"><a class="nav-link" href="<?= base_url('layanan') ?>"><i class="fas fa-spa me-1"></i>Layanan</a></li>
-                <li class="nav-item"><a class="nav-link" href="<?= base_url('faq') ?>"><i class="fas fa-question-circle me-1"></i>FAQ</a></li>
-                <li class="nav-item"><a class="nav-link" href="<?= base_url('kontak') ?>"><i class="fas fa-envelope me-1"></i>Kontak</a></li>
+                <li class="nav-item"><a class="nav-link" href="#tentang-kami"><i class="fas fa-info-circle me-1"></i>Tentang Kami</a></li>
+                <li class="nav-item"><a class="nav-link" href="#services"><i class="fas fa-spa me-1"></i>Layanan</a></li>
+                <li class="nav-item"><a class="nav-link" href="#testimonial"><i class="fas fa-star me-1"></i>Testimonial</a></li>
+                <li class="nav-item"><a class="nav-link" href="#features"><i class="fas fa-heart me-1"></i>Kenapa Kami</a></li>
+                <li class="nav-item"><a class="nav-link" href="/faq"><i class="fas fa-question-circle me-1"></i>FAQ</a></li>
+                <li class="nav-item"><a class="nav-link" href="/kontak"><i class="fas fa-envelope me-1"></i>Kontak</a></li>
             </ul>
             
             <!-- Mobile Hamburger -->
@@ -528,9 +564,10 @@
     <!-- Sidebar Navigation (Mobile Only) -->
     <div class="sidebar-nav" id="sidebarNav">
         <ul style="list-style: none; margin: 0; padding: 0; width: 100%;">
-            <li><a class="nav-link" href="<?= base_url('/') ?>#tentang-kami"><i class="fas fa-info-circle"></i>Tentang Kami</a></li>
-            <li><a class="nav-link" href="<?= base_url('/') ?>#services"><i class="fas fa-spa"></i>Layanan</a></li>
-            <li><a class="nav-link" href="<?= base_url('/') ?>#features"><i class="fas fa-star"></i>Kenapa Kami</a></li>
+            <li><a class="nav-link" href="#tentang-kami"><i class="fas fa-info-circle"></i>Tentang Kami</a></li>
+            <li><a class="nav-link" href="#services"><i class="fas fa-spa"></i>Layanan</a></li>
+            <li><a class="nav-link" href="#testimonial"><i class="fas fa-star"></i>Testimonial</a></li>
+            <li><a class="nav-link" href="#features"><i class="fas fa-heart"></i>Kenapa Kami</a></li>
             <li><a class="nav-link" href="<?= base_url('faq') ?>"><i class="fas fa-question-circle"></i>FAQ</a></li>
             <li><a class="nav-link" href="<?= base_url('kontak') ?>"><i class="fas fa-envelope"></i>Kontak</a></li>
         </ul>
@@ -581,27 +618,31 @@
     <!-- Footer Premium -->
     <footer class="footer-premium">
         <div class="container-lg">
-            <div class="row">
-                <div class="col-md-3 mb-4">
-                    <h5><i class="fas fa-spa me-2"></i><?= env('BRAND_NAME', 'Heritage Massage') ?></h5>
-                    <p><?= env('BRAND_TAGLINE', 'Premium layanan pijat panggilan di Yogyakarta dengan profesional bersertifikat internasional dan berpengalaman lebih dari 10 tahun.') ?></p>
+            <div class="row g-4">
+                <div class="col-md-4 col-sm-6 mb-3 text-center text-md-start">
+                    <h5 style="font-size: 1.1rem; margin-bottom: 1rem;"><i class="fas fa-spa me-2"></i><?= env('BRAND_NAME', 'Heritage Massage') ?></h5>
+                    <p style="font-size: 0.9rem; line-height: 1.6;"><?= env('BRAND_TAGLINE', 'Relaksasi Nyaman, Pelayanan Berkesan') ?></p>
                 </div>
-                <div class="col-md-3 mb-4">
-                    <h5><i class="fas fa-map-marker-alt me-2"></i>Wilayah Layanan</h5>
-                    <p><?= env('BRAND_ADDRESS', 'Yogyakarta, Indonesia') ?></p>
-                    <p>Melayani: Malioboro, Sleman, Bantul, Depok, dan sekitarnya</p>
+                <div class="col-md-4 col-sm-6 mb-3 text-center text-md-start">
+                    <h5 style="font-size: 1.1rem; margin-bottom: 1rem;"><i class="fas fa-map-marker-alt me-2"></i>Wilayah Layanan</h5>
+                    <p style="font-size: 0.9rem; line-height: 1.6;">
+                        <strong><?= env('BRAND_ADDRESS', 'Yogyakarta, Indonesia') ?></strong><br>
+                        <small>Melayani: Malioboro, Sleman, Bantul, Depok, dan sekitarnya</small>
+                    </p>
                 </div>
-                <div class="col-md-3 mb-4">
-                    <h5><i class="fas fa-phone me-2"></i>Hubungi Kami</h5>
-                    <p><i class="fas fa-phone-alt me-2"></i><?= env('BRAND_PHONE', '+62 812 3456 7890') ?></p>
-                    <p><i class="fab fa-whatsapp me-2"></i><a href="https://wa.me/<?= env('WHATSAPP_NUMBER', '6281234567890') ?>" target="_blank" class="text-decoration-none">WhatsApp</a></p>
-                    <p><i class="fas fa-envelope me-2"></i><?= env('ADMIN_EMAIL', 'admin@kindmassage.com') ?></p>
+                <div class="col-md-4 col-sm-12 mb-3 text-center text-md-start">
+                    <h5 style="font-size: 1.1rem; margin-bottom: 1rem;"><i class="fas fa-phone me-2"></i>Hubungi Kami</h5>
+                    <p style="font-size: 0.9rem; line-height: 1.8;">
+                        <span><i class="fas fa-phone-alt me-2" style="color: #D4AF37;"></i><?= env('BRAND_PHONE', '+62 812 3456 7890') ?></span><br>
+                        <a href="https://wa.me/<?= env('WHATSAPP_NUMBER', '6281234567890') ?>" target="_blank" class="text-decoration-none" style="color: #25D366;"><i class="fab fa-whatsapp me-2"></i>WhatsApp</a><br>
+                        <span><i class="fas fa-envelope me-2" style="color: #D4AF37;"></i><?= env('ADMIN_EMAIL', 'admin@kindmassage.com') ?></span>
+                    </p>
                 </div>
             </div>
-            <hr class="bg-light opacity-25">
+            <hr class="bg-light opacity-25 my-3">
             <div class="text-center">
-            <p style="color: #B8A87E; margin: 0;">&copy; <?= date('Y') ?> <?= env('BRAND_NAME', 'Heritage Massage') ?>. All rights reserved.</p>
-            <p style="color: #8B6F47; font-size: 0.9rem; margin-top: 0.5rem;"><?= env('BRAND_TAGLINE', 'Pijat Panggilan Profesional Yogyakarta | Relaksasi Premium di Rumah Anda') ?></p>
+                <p style="color: #B8A87E; margin: 0; font-size: 0.9rem;">&copy; <?= date('Y') ?> <?= env('BRAND_NAME', 'Heritage Massage') ?>. All rights reserved.</p>
+                <p style="color: #8B6F47; font-size: 0.85rem; margin-top: 0.5rem;"><?= env('BRAND_TAGLINE', 'Pijat Panggilan Profesional Yogyakarta | Relaksasi Premium di Rumah Anda') ?></p>
             </div>
         </div>
     </footer>
@@ -695,6 +736,55 @@
                }
            });
        });
+       
+       // Handle navbar links - smooth scroll to anchor
+       document.querySelectorAll('.navbar-nav a[href*="#"]').forEach(link => {
+           link.addEventListener('click', function(e) {
+               const href = this.getAttribute('href');
+               if (href && href.includes('#')) {
+                   const hash = href.substring(href.indexOf('#'));
+                   const target = document.querySelector(hash);
+                   if (target) {
+                       setTimeout(function() {
+                           target.scrollIntoView({ behavior: 'smooth' });
+                       }, 50);
+                   }
+               }
+           });
+       });
+
+       // Ensure root-relative links use current origin (preserve host and port)
+       document.querySelectorAll('a[href^="/"]').forEach(link => {
+           const href = link.getAttribute('href');
+           // Skip links that are just '/' or contain protocol
+           if (!href || href === '/' || href.startsWith('//') || href.startsWith('/#')) return;
+           link.addEventListener('click', function(e) {
+               // Use current origin + href to preserve the host and port
+               const targetUrl = window.location.origin + href;
+               // If already the same origin, allow default navigation; otherwise force using origin
+               if (new URL(targetUrl).origin === window.location.origin) {
+                   // allow default
+                   return;
+               }
+               e.preventDefault();
+               window.location.href = targetUrl;
+           });
+       });
+
+       // Make clicking the header brand always go to the server at port 8080 on the current host
+       const brandLink = document.getElementById('brandLink');
+       if (brandLink) {
+           brandLink.addEventListener('click', function(e) {
+               e.preventDefault();
+               const target = window.location.protocol + '//' + window.location.hostname + ':8080/';
+               // If already on that origin+port, reload; otherwise navigate
+               if (window.location.href.startsWith(target)) {
+                   window.location.reload();
+               } else {
+                   window.location.href = target;
+               }
+           });
+       }
     </script>
     <?= $this->renderSection('additional_js') ?>
 </body>

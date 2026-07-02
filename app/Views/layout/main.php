@@ -14,7 +14,7 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="<?= isset($meta_title) ? $meta_title : 'Kind Massage - Pijat Panggilan Profesional di Yogyakarta' ?>">
     <meta property="og:description" content="<?= isset($meta_description) ? $meta_description : 'Layanan pijat panggilan profesional ke rumah, hotel, apartemen, villa Anda di Yogyakarta dan sekitarnya.' ?>">
-    <meta property="og:image" content="<?= base_url('assets/images/og-image.jpg') ?>">
+    <meta property="og:image" content="/assets/images/og-image.jpg">
     <meta property="og:url" content="<?= current_url() ?>">
     <meta property="og:site_name" content="Kind Massage">
     
@@ -28,14 +28,14 @@
     <link rel="canonical" href="<?= current_url() ?>">
     
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="<?= base_url('assets/images/favicon.png') ?>">
-    <link rel="apple-touch-icon" href="<?= base_url('assets/images/apple-touch-icon.png') ?>">
+    <link rel="icon" type="image/png" href="/assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
     
-    <title><?= isset($meta_title) ? $meta_title : 'Kind Massage - Pijat Panggilan Profesional di Yogyakarta' ?></title>
+    <title><?= isset($meta_title) ? $meta_title : 'Heritage Massage — Relaksasi Nyaman, Pelayanan Berkesan' ?></title>
     
     <!-- Stylesheets -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="<?= base_url('assets/css/style.css') ?>">
+    <link rel="stylesheet" href="/assets/css/style.css">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -57,7 +57,7 @@
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         "name": "Kind Massage",
-        "image": "<?= base_url('assets/images/logo.png') ?>",
+        "image": "/assets/images/logo.png",
         "description": "Pijat Panggilan Profesional di Yogyakarta",
         "telephone": "<?= env('BRAND_PHONE', '+62 81 1234 5678') ?>",
         "priceRange": "$$",

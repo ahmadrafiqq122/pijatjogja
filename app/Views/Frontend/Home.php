@@ -14,6 +14,25 @@
     </div>
 </section>
 
+<!-- Tentang Kami -->
+<section class="py-5" id="tentang-kami" style="background: white;">
+    <div class="container-lg">
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <h2 class="section-title" data-aos="fade-up" data-aos-duration="800">Tentang Kami</h2>
+            
+            <p data-aos="fade-up" data-aos-delay="200" data-aos-duration="800" style="color: #64748B; font-size: 1rem; line-height: 1.8; margin-bottom: 1.5rem; text-align: left;">
+                Heritage Massage adalah penyedia layanan pijat panggilan profesional di Yogyakarta. Kami memiliki tim terapis bersertifikat internasional dengan pengalaman bertahun-tahun di bidangnya, memberikan pengalaman relaksasi yang optimal dengan teknik massage tradisional dan modern.
+            </p>
+            
+            <p data-aos="fade-up" data-aos-delay="400" data-aos-duration="800" style="color: #64748B; font-size: 1rem; line-height: 1.8; margin-bottom: 3rem; text-align: left;">
+                Kepuasan pelanggan adalah prioritas kami. Kami melayani panggilan ke rumah, hotel, apartemen Anda di seluruh Yogyakarta dengan tarif terjangkau dan transparan.
+            </p>
+            
+            <img data-aos="zoom-in" data-aos-delay="600" data-aos-duration="800" src="/heritage.png" alt="Heritage Massage" style="width: 100%; max-width: 100%; border-radius: 16px; box-shadow: 0 10px 40px rgba(0,0,0,0.15);">
+        </div>
+    </div>
+</section>
+
 <!-- Why Choose Us -->
 <section class="py-5" id="why-choose-us">
     <div class="container-lg">
@@ -85,7 +104,7 @@
                         <p><?= substr(htmlspecialchars($service['description'] ?? ''), 0, 100) ?>...</p>
                     </div>
                     <div class="service-card-footer">
-                        <a href="<?= base_url('layanan/' . $service['slug']) ?>" class="text-decoration-none" style="color: #D4AF37;">
+                        <a href="/layanan/<?= $service['slug'] ?>" class="text-decoration-none" style="color: #D4AF37;">
                             Pelajari Lebih <i class="fas fa-arrow-right ms-1"></i>
                         </a>
                     </div>
@@ -149,7 +168,7 @@
             <?php endforeach; ?>
         </div>
         <div class="text-center mt-4">
-            <a href="<?= base_url('pricing') ?>" class="btn btn-gold">Lihat Semua Paket</a>
+            <a href="/pricing" class="btn btn-gold">Lihat Semua Paket</a>
         </div>
     </div>
 </section>
@@ -163,7 +182,7 @@
             <div class="col-md-4">
                 <div class="p-3" style="background: white; border-radius: 8px; border-left: 4px solid #D4AF37; text-align: center;">
                     <h6 class="mb-0">
-                        <a href="<?= base_url('area-layanan/' . $area['slug']) ?>" class="text-decoration-none" style="color: #2B1810;">
+                        <a href="/area-layanan/<?= $area['slug'] ?>" class="text-decoration-none" style="color: #2B1810;">
                             <?= htmlspecialchars($area['name']) ?>
                         </a>
                     </h6>
