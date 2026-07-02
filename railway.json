@@ -1,0 +1,36 @@
+{
+  "name": "pijatjogja",
+  "description": "Heritage Massage Booking System",
+  "env": [
+    {
+      "name": "CI_ENVIRONMENT",
+      "description": "CodeIgniter Environment",
+      "default": "production"
+    },
+    {
+      "name": "app.baseURL",
+      "description": "Base URL of the application",
+      "default": "https://$railway_public_domain"
+    },
+    {
+      "name": "database.default.hostname",
+      "description": "Database hostname",
+      "default": "${{MYSQLHOST}}"
+    },
+    {
+      "name": "database.default.database",
+      "description": "Database name",
+      "default": "${{MYSQL_DATABASE}}"
+    },
+    {
+      "name": "database.default.username",
+      "description": "Database username",
+      "default": "${{MYSQL_USER}}"
+    },
+    {
+      "name": "database.default.password",
+      "description": "Database password",
+      "default": "${{MYSQL_PASSWORD}}"
+    }
+  ]
+}
