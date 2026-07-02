@@ -1,0 +1,35 @@
+User-agent: *
+Allow: /
+
+Sitemap: http://localhost/pijatjogja/sitemap.xml
+
+# Disallow admin and sensitive areas
+Disallow: /admin/
+Disallow: /login/
+Disallow: /register/
+Disallow: /api/admin/
+Disallow: /writable/
+Disallow: /vendor/
+Disallow: /tests/
+
+# Allow important files
+Allow: /public/
+
+# Crawl delay and rate limiting
+Crawl-delay: 1
+Request-rate: 10/1s
+
+# Google Search Console
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+Request-rate: unlimited
+
+# Other search engines
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 1

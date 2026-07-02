@@ -1,0 +1,4 @@
+
+# Debug logging
+RewriteLog "/tmp/rewrite.log"
+RewriteLogLevel 3
